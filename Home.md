@@ -36,7 +36,7 @@ The script will associate all created models with said field-set.
 ### Custom Fields
 Custom field data is passed into SnipeIT using an array, the fields must be referred to their internal database name. To get this information, Connect to your Snipe-IT instance with SnipeITPS and run the command below:
 
-``Get-SnipeItCustomField
+`Get-SnipeItCustomField`
 
 This command will return all information for all custom fields, DB_Column_Name is the name to refer to in the script
 
@@ -46,7 +46,7 @@ On your Snipe-IT dashboard, expand the left-side hamburger menu and open the set
 
 You will likely need to change the field set ID in the script to match yours, to get your fieldset id run the command:
 
-``Get-SnipeITFieldset
+`Get-SnipeITFieldset`
 
 This will return all info on all available field sets, make note of the ID of the field set you are using.
 
